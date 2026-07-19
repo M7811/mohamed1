@@ -1,4 +1,4 @@
-[7/19/2026 2:04 PM] كوزمين: <!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -38,7 +38,7 @@
 
 </body>
 </html>
-[7/19/2026 2:04 PM] كوزمين: <!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -76,7 +76,7 @@
 
 </body>
 </html>
-[7/19/2026 2:05 PM] كوزمين: <!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -125,7 +125,7 @@
 
 </body>
 </html>
-[7/19/2026 2:05 PM] كوزمين: <!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -164,8 +164,7 @@
     </footer>
 
 </body>
-</html>
-[7/19/2026 2:05 PM] كوزمين: <!DOCTYPE html>
+</html> <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
